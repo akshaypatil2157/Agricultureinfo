@@ -1,0 +1,13 @@
+.weather-container {
+  min-height: 100vh;
+  background-image: url("/public/City.png");   /* put image in public folder */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #e9e2e2;
+  text-shadow: 1px 1px 3px black;
+}

@@ -1,0 +1,95 @@
+/* Center the form on the page */
+.login-container {
+  width: 350px;
+  margin: 120px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Input box styling */
+.login-container input {
+  width: 90%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+/* Focus effect */
+.login-container input:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.4);
+  outline: none;
+}
+
+/* Button styling */
+.login-container button {
+  width: 95%;
+  padding: 12px;
+  background-color: #4a90e2;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background-color: #357ABD;
+}
+/* Full page background image */
+/* body {
+  margin: 0;
+  padding: 0;
+  background-image: url("/Loginimg.png"); /* change path */
+  /* background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: Arial, sans-serif;
+} */ /*/
+
+/* Login box styling */
+.login-container {
+  width: 350px;
+  margin: 120px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.15);  /* transparent glass effect */
+  backdrop-filter: blur(10px);            /* blur background */
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+/* Inputs */
+.login-container input {
+  width: 90%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+/* Button */
+.login-container button {
+  width: 95%;
+  padding: 12px;
+  background-color: #4a90e2;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Reset component spacing */
+.reset-container {
+  margin-top: 15px;
+}
